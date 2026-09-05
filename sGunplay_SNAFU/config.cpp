@@ -35,8 +35,8 @@ class CfgMods {
 class CfgVehicles {
 
 	///////////////////////////////////////////////////////////////////// OPTICS
-	class ItemOptics_Base;
-	class SNAFU_Elcan_Base : ItemOptics_Base {
+	class ItemOptics;
+	class SNAFU_Elcan_Base : ItemOptics {
 		s_pipRadius = 0.45;
 		s_pipMagnification = 0.3;
 		s_pipBlur = 0.02;
@@ -45,7 +45,7 @@ class CfgVehicles {
 			PPBlurProperties=0.6;
 		};
 	};
-	class SNAFU_Leupold_Mark8_Base : ItemOptics_Base {
+	class SNAFU_Leupold_Mark8_Base : ItemOptics {
 		s_nearPlaneOverride = 0.4;
 		s_isFullscreen = 1;
 		s_pipRadius = 0.21;
@@ -56,7 +56,7 @@ class CfgVehicles {
 			PPBlurProperties=0.6;
 		};
 	};
-	class SNAFU_Nightforce_Base : ItemOptics_Base {
+	class SNAFU_Nightforce_Base : ItemOptics {
 		s_nearPlaneOverride = 0.4;
 		s_isFullscreen = 1;
 		s_pipRadius = 0.24;
@@ -67,7 +67,7 @@ class CfgVehicles {
 			PPBlurProperties=0.6;
 		};
 	};
-	class SNAFU_Tango6T_Base : ItemOptics_Base {
+	class SNAFU_Tango6T_Base : ItemOptics {
 		s_nearPlaneOverride = 0.3;
 		s_pipRadius = 0.3;
 		s_pipMagnification = 0.3;
@@ -77,14 +77,14 @@ class CfgVehicles {
 			PPBlurProperties=0.6;
 		};
 	};
-	class SNAFU_Trijicon_Base : ItemOptics_Base {
+	class SNAFU_Trijicon_Base : ItemOptics {
 		s_nearPlaneOverride = 0.25;
 		s_pipRadius = 0.175;
 		s_pipMagnification = 0.5;
 		s_pipBlur = 0.025;
 		s_pipChromAber = 0.2;
 	};
-	class SNAFU_Kahles_Base : ItemOptics_Base {
+	class SNAFU_Kahles_Base : ItemOptics {
 		s_nearPlaneOverride = 0.2;
 		s_isFullscreen = 1;
 		s_pipRadius = 0.3;
@@ -92,7 +92,7 @@ class CfgVehicles {
 		s_pipBlur = 0.04;
 		s_pipChromAber = 0.3;
 	};
-	class SNAFU_HuntingOptic : ItemOptics_Base {
+	class SNAFU_HuntingOptic : ItemOptics {
 		s_showEnterMisalignment = 1;
 		s_isFullscreen = 1;
 		s_pipRadius = 2.0;
@@ -807,7 +807,7 @@ class cfgWeapons {
 		s_recoilControlMisalignmentY = 0.70;
 		s_recoilControlKick = 0.70;
 	};
-	class SNAFURSASS_Base : BoltActionRifle_Base {
+	class SNAFURSASS_Base : Rifle_Base {
 		s_recoilControlStabilityX = 0.65;
 		s_recoilControlStabilityY = 0.65;
 		s_recoilControlMisalignmentX = 0.70;
