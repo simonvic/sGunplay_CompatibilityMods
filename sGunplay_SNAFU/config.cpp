@@ -963,15 +963,15 @@ class cfgWeapons {
 		s_recoilControlMisalignmentY = 0.75;
 		s_recoilControlKick = 0.70;
 	};
-	class SNAFUAutoSScript;
-	class GCGN_BenelliM4_Base : SNAFUAutoSScript {
+	class R12_Base;
+	class GCGN_BenelliM4_Base : R12_Base {
 		s_recoilControlStabilityX = 0.70;
 		s_recoilControlStabilityY = 0.70;
 		s_recoilControlMisalignmentX = 0.70;
 		s_recoilControlMisalignmentY = 0.75;
 		s_recoilControlKick = 0.70;
 	};
-	class Spas12_Base: SNAFUAutoSScript {
+	class Spas12_Base: R12_Base {
 		s_recoilControlStabilityX = 0.70;
 		s_recoilControlStabilityY = 0.70;
 		s_recoilControlMisalignmentX = 0.70;
