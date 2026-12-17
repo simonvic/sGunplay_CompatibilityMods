@@ -28,7 +28,17 @@ class CfgMods {
 		extra = 0;
 		type = "mod";
 
-		dependencies[] = {};
+		dependencies[] = {
+			"World"
+		};
+		class defs {
+			class worldScriptModule {
+				value = "";
+				files[] = {
+					"simonvic/sGunplay_CompatibilityMods/sGunplay_SNAFU/scripts/4_World"
+				};
+			};
+		};
 	};
 };
 
